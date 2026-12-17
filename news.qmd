@@ -2,6 +2,8 @@
 title: "お知らせ一覧"
 ---
 
+-   **2026-12-17**: 先日Frontiers in Bioinformatics誌にアクセプトされた論文 ([PANDA: phased analysis of DNA amplicons for read-level methylation profiling and heterogeneity assessment](https://doi.org/10.3389/fbinf.2026.2009150)) が出版されました。
+
 -   **2026-11-24**: [[BMB2026＠横浜]{.underline}](https://www.aeplan.co.jp/bmb2026/) (12/1〜4) に参加します。2日目 (12/2) にサイエンスピッチとポスター発表を行います。[2SP-26-02 (14:03–14:06), 2P-0683 (15:00–16:00)]
 
 -   **2026-11-18**: 筆頭著者・責任著者として執筆した論文 (PANDA: phased analysis of DNA amplicons for read-level methylation profiling and heterogeneity assessment) がFrontiers in Bioinformatics誌にアクセプトされました！獨協医科大学ゲノム医科学講座・小林久人先生との共同研究成果です。
