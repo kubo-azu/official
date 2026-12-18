@@ -14,7 +14,7 @@ title: "これまでの成果"
 
 -   **[Kubota, A.]{.underline}**, Kojima, K., Koketsu, S., Kannon, T., Sato, T., Hosomichi, K., Shinohara, Y.\*, & Tajima, A\*. (2025). Housing environment bilaterally alters transcriptomic profile in the rat hippocampal CA1 region. *PLoS One*, 20(12), e0338190. <https://doi.org/10.1371/journal.pone.0338190>.
 
--   **[Kubota, A.]{.underline}**\*, & Tajima, A. (2025). Click-qPCR: A Simple Tool for Interactive qPCR Data Analysis. *Bio-Protocol*, 15(1384). <https://doi.org/10.21769/BioProtoc.5513>.
+-   **[Kubota, A.]{.underline}**\*, & Tajima, A. (2025). Click-qPCR: A Simple Tool for Interactive qPCR Data Analysis. *Bio-Protocol*, 15(22), e5513. <https://doi.org/10.21769/BioProtoc.5513>.
 
 ## 学会等発表
 
